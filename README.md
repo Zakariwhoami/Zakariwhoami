@@ -1,1 +1,1 @@
-Software engineer working in C++. I build tools that are fast, dependable, and built to last
+Software engineer working in C++. & working with reactjs, I build tools that are fast, dependable, and built to last
